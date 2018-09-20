@@ -1,4 +1,4 @@
-Broker
+Broker --> architectural pattern
 
 Singelton
 
