@@ -21,4 +21,6 @@
 * tail
 * awk -F ' ' '{print }'
 * nl
-
+* more
+* less
+* sed s/abc/xyz/g 
