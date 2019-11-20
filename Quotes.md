@@ -7,3 +7,5 @@ _**# All people are born with the same talent. Talent to learn talents**_
 Never say only one person can do the job a new person if given the time could also do the job
 
 _**# Unknown risk, Unknown reward, Unknown hardship, Unknown future... but rather take the risk to become better**_
+
+_**# Believe in God's Providence control Evil Desire of the heart**_
