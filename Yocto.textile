@@ -8,13 +8,12 @@ local.conf
 
 #if not assigned assign value
 MACHINE ?=
-
 #openssl forcing
 PREFERRED_VERSION_openssl_forcevariable  = "1.1.1%"
 PREFERRED_VERSION_openssl-native  = "1.1.1%"
 PREFERRED_VERSION_nativesdk-openssl = "1.1.1%"
 PREFERRED_VERSION_openssl  = "1.1.1%"
-# control the threads
+#control the threads
 BB_NUMBER_THREADS = "2"
 #sytemd forcing
 DISTRO_FEATURES_append = " systemd"
