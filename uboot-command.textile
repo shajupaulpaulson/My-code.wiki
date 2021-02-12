@@ -1,0 +1,22 @@
+=>  fw_printenv
+ bootdelay=1
+ baudrate=115200
+ ipaddr=192.168.0.2
+ serverip=192.168.0.1
+ netmask=255.255.255.0
+ bootfile="uImage"
+ filesize=B81A24
+ bootcmd=nand read 80200000 280000 400000;bootm 80200000
+ bootargs=console=ttyS2,115200n8 console=tty0 root=/dev/mtdblock4 rw rootfstyp=jffs2 nohz=off
+ stdin=serial   
+ stdout=serial
+ stderr=serial
+=> setenv ipaddr 192.168.1.3
+=> setenv serverip 192.168.1.2
+=> setenv bootargs 'root=/dev/mmcblk1p1 rw rootfstype=ext4 rootwait'
+=> setenv bootcmd 'ext4load mmc 0:1 0x48080000 /boot/Image-h3ulcb.bin;ext2load mmc 0:1 0x48000000 /boot/Image-r8a7795-h3ulcb.dtb;booti 0x48080000 - 0x48000000'
+=> run bootcmd
+
+or Permanant saving
+=> saveenv
+=> 
