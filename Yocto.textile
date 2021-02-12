@@ -1,11 +1,14 @@
 https://elinux.org/R-Car/Boards/Yocto-Gen3/v3.21.0
+
 https://developers.redhat.com/blog/2018/10/22/introduction-to-linux-interfaces-for-virtual-networking/
 
 ***
 
 local.conf
+
 #if not assigned assign value
 MACHINE ?=
+
 #openssl forcing
 PREFERRED_VERSION_openssl_forcevariable  = "1.1.1%"
 PREFERRED_VERSION_openssl-native  = "1.1.1%"
