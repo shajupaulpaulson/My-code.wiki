@@ -1,5 +1,5 @@
 https://adbshell.com/commands/adb-shell-screencap
-
+____
 ~$ adb connect <ipaddress>
 
 ~$ adb shell
@@ -22,3 +22,4 @@ adb: error: remote object '/var/tmp/*' does not exist
 adb: error: remote object '/var/tmp/*.log' does not exist
 ~/work/logs$ adb pull /var/tmp/ .
 /var/tmp/: 18 files pulled. 5.9 MB/s (6392488 bytes in 1.028s)
+____
