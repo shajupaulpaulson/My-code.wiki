@@ -6,3 +6,5 @@ So now i try to expand to lot more on programming and scripting language.
 All the code are meant to working on Ubuntu Linux and tested on the same.
 
 [Generic Quotes](https://github.com/shajupaulpaulson/My-code/wiki/Quotes)
+
+[adb](https://github.com/shajupaulpaulson/My-code/wiki/adb)
